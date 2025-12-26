@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="gallery-container">
+    <h1>My Image Gallery</h1>
+
+    <!-- Add Image from URL -->
+    <div class="add-image-form">
+      <input type="text" id="image-url" placeholder="Enter image URL" />
+      <button onclick="addImageFromURL()">Add from URL</button>
+    </div>
+
+    <!-- Upload Image from Device -->
+    <div class="upload-form">
+      <input type="file" id="upload" accept="image/*" />
+      <button onclick="addImageFromFile()">Upload</button>
+    </div>
+
+    <!-- Gallery Section -->
+    <div class="gallery" id="gallery">
+      <img src="C:\Users\ABHISHEK\OneDrive\Desktop\ABHI\Online Food Menu\p1.jpg" alt="Image 1">
+      <img src="C:\Users\ABHISHEK\OneDrive\Desktop\ABHI\Online Food Menu\p2.jpg" alt="Image 2">
+      <img src="C:\Users\ABHISHEK\OneDrive\Desktop\ABHI\Online Food Menu\p3.jpg" alt="Image 3">
+      <img src="C:\Users\ABHISHEK\OneDrive\Desktop\ABHI\Online Food Menu\p4.jpg" alt="Image 4">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
